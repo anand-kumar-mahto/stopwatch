@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Stopwatch</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Modern Stopwatch</h1>
+            <div class="theme-toggle">
+                <input type="checkbox" id="themeSwitch" class="theme-switch__checkbox">
+                <label for="themeSwitch" class="theme-switch__label">
+                    <span class="theme-switch__inner"></span>
+                    <span class="theme-switch__switch"></span>
+                </label>
+            </div>
+        </header>
+
+        <main>
+            <div class="stopwatch-container">
+                <div class="stopwatch-display" id="display">00:00:00</div>
+                
+                <div class="controls">
+                    <button class="btn btn-start" id="startBtn">Start</button>
+                    <button class="btn btn-pause" id="pauseBtn">Pause</button>
+                    <button class="btn btn-reset" id="resetBtn">Reset</button>
+                    <button class="btn btn-lap" id="lapBtn">Lap</button>
+                </div>
+
+                <div class="lap-times-container">
+                    <h2>Lap Times</h2>
+                    <div class="lap-times" id="lapTimes"></div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Modern Stopwatch &copy; 2025</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

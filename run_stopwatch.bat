@@ -1,0 +1,3 @@
+@echo off
+echo Opening Modern Stopwatch...
+start "" "index.html"
